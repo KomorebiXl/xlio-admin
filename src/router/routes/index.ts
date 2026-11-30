@@ -1,8 +1,9 @@
 import type { RouteRecordRaw } from 'vue-router'
+import { Layout } from './layout'
+import systemRoutes from './modules/system'
+import nestedRoutes from './modules/nested'
 
-const Layout = () => import('@/layouts/index.vue')
-
-/** 静态路由：无需权限，所有人可见 */
+/** 静态路由：无需权限，所有人可见（第 4 步接入动态路由后再拆分） */
 export const constantRoutes: RouteRecordRaw[] = [
   {
     path: '/',
@@ -17,6 +18,9 @@ export const constantRoutes: RouteRecordRaw[] = [
       },
     ],
   },
+  ...systemRoutes,
+  ...nestedRoutes,
+  // 404 必须放在最后
   {
     path: '/:pathMatch(.*)*',
     name: 'NotFound',
