@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { Expand, Fold, Moon, Sunny } from '@element-plus/icons-vue'
 import { useAppStore } from '@/stores/modules/app'
+import Breadcrumb from './Breadcrumb.vue'
 
 const appStore = useAppStore()
 </script>
@@ -13,7 +14,7 @@ const appStore = useAppStore()
         <Fold v-else />
       </el-icon>
       <!-- 2.3 替换为 Breadcrumb -->
-      <span>Breadcrumb</span>
+      <Breadcrumb />
     </div>
     <div class="header-right">
       <el-icon class="header-action" :size="18" @click="appStore.toggleDark">
