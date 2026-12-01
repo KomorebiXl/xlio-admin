@@ -9,6 +9,6 @@
   flex: 1;
   padding: 20px;
   overflow-y: auto;
-  background-color: #f1efe8; // 占位色
+  background-color: var(--el-bg-color-page);
 }
 </style>

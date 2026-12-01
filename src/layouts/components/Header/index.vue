@@ -33,7 +33,8 @@ const appStore = useAppStore()
   justify-content: space-between;
   height: $header-height;
   padding: 0 16px;
-  background-color: #e1f5ee; // 占位色
+  background-color: var(--el-bg-color);
+  border-bottom: 1px solid var(--el-border-color-light);
 }
 
 .header-left,
