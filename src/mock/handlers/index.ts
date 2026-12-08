@@ -1,4 +1,6 @@
 import type { AnyHandler } from 'msw'
+import { authHandlers } from './auth'
+import { menuHandlers } from './menu'
+import { userHandlers } from './user'
 
-// 3.3 起按模块拆分（auth / user / menu），在这里汇总
-export const handlers: AnyHandler[] = []
+export const handlers: AnyHandler[] = [...authHandlers, ...userHandlers, ...menuHandlers]
